@@ -1,0 +1,4 @@
+# Eclipse / Java
+**/build/
+**/bin/
+*.class
